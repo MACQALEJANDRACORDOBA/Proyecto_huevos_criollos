@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--metadatos-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--titulo-->
+     <title> sistema de huevos criollos </title>
+
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!---css-->
+    <link href="menuStyle.css" rel="stylesheet">
+</head>
+
+<body>
+<!---logo y titulo-->                          
+<header class="encabezado">
+    <div class="encabezado-contenido">
+        <img src="imagenes/logo.png" alt="Logo del sistema" class="logo">
+        <h1 class="titulo-sistema">Gestión de huevos criollos</h1>
+    </div>
+</header>
+
+<!---calendario- inicio-->
+<section class="selector-mes">
+    <button class="btn-nav">&lt;</button> <!--para que me quede las flechas fuera de la tarjeta:[FLECHA]   [ TARJETA DEL MES ]   [FLECHA] Eso se logra con un contenedor externo flex
+    Las flechas son hermanas de la tarjeta, no hijas.-->
+    <div class="tarjeta-mes">
+       <!--En HTML, el orden importa:Primero el texto, luego el ícono. lo habia hecho al reves y me aparecia el icono del calendario a la izquierda y yo lo queria a la derecha-->
+        <div class="mes-info">
+            <span>Enero 2026</span>
+            <i class="bi bi-calendar4 icono-calendario"></i>
+        </div>
+    </div>
+    <button class="btn-nav">&gt;</button>
+    
+</section>
+
+
+
+
+<div class="menu-principal">
+<!--BOTON 1: menu principal:Boton tipo “acción principal con submenú, Bootstrap ya sabe hacer esto → se llama Dropdown.-->
+    <div class="dropdown">
+        <button class="btn boton-menu dropdown-toggle" type="button" data-bs-toggle="dropdown">
+            <span class="icono-circulo">+</span>
+            <span class="texto-boton">Nuevo registro</span>
+        </button>
+        <ul class="dropdown-menu"> <!--trate de agrege las clase dropdown-menu-center y menu-desplegable para poder centarlo en css pero no quedo-->
+           <li>
+                <a class="dropdown-item item-menu" href="produccion.html">
+                <i class="bi bi-box-seam icono-item"></i>
+                 <span>Producción</span>
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item item-menu" href="#">
+                <i class="bi-cash-coin icono-item"></i>
+                 <span>Ventas</span>
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item item-menu" href="#">
+                <i class="bi-receipt icono-item"></i>
+                 <span>Gastos</span>
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item item-menu" href="#">
+                <i class="bi-basket icono-item"></i>
+                 <span>Consumo</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+<!-- BOTON 2: Reportes -->
+    <a href="reportes.html" class="boton-menu boton-reportes">
+        <span class="icono-circulo icono-reportes">
+            <i class="bi bi-bar-chart"></i>
+        </span>
+        <span class="texto-boton">Reportes</span>
+    </a>
+</div> 
+<!--BOTON 3: Salida-->  
+<div class="contenedor-salida">
+    <button class="btn boton-salida">
+    <i class="bi bi-box-arrow-right"></i>
+    <span>Salida</span>
+</button>
+    
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

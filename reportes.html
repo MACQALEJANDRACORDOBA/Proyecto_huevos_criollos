@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+      <!---meta-->
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Reporte mensual</title>
+      <!--bootstrap-->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <!--iconos de bootstrap--> 
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+      <!---css-->
+      <link href="reporteStyle.css" rel="stylesheet">
+        </head>
+<!---
+Pantalla: Reporte mensual
+Sistema: Gestión de producción y ventas de huevos criollos
+Tecnologías usadas: HTML5 + Bootstrap 5
+Diseño responsivo usando grid de Bootstrap
+-->
+<body class="bg-light">
+
+<div class="container py-4">
+
+    <div class="row justify-content-center">
+
+        <!-- Columna central responsiva -->
+        <div class="col-12 col-md-10 col-lg-6">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body">
+
+                    <!-- SELECTOR DE FECHA -->
+                    <div class="row g-2 mb-3 text-center">
+
+                        <div class="col-2">
+                            <button class="btn btn-outline-secondary w-100">
+                                <i class="bi bi-chevron-left"></i>
+                            </button>
+                        </div>
+
+                        <div class="col-5">
+                            <button class="btn btn-outline-success w-100">
+                                Diciembre 2025
+                                <i class="bi bi-calendar"></i>
+                            </button>
+                        </div>
+
+                        <div class="col-2">
+                            <button class="btn btn-outline-secondary w-100">
+                                <i class="bi bi-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="col-3">
+                            <button class="btn btn-success w-100">
+                                Anual
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOTÓN REPORTE -->
+                    <div class="row mb-3">
+                        <div class="col-12">
+                            <button class="btn btn-secondary w-100">
+                                <i class="bi bi-eye"></i> Reporte
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <!-- TARJETAS DE INFORMACIÓN -->
+                    <div class="row g-3">
+
+                        <!-- GANANCIA -->
+                        <div class="col-12">
+                            <div class="card text-center">
+                                <div class="card-body">
+
+                                    <i class="bi bi-cash-stack fs-3"></i>
+
+                                    <h6 class="mt-2">Ganancia enero 2026</h6>
+
+                                    <h5>$548.500</h5>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- PRODUCCIÓN -->
+                        <div class="col-12 col-md-6">
+                            <div class="card text-center">
+                                <div class="card-body">
+
+                                    <i class="bi bi-egg-fried fs-3"></i>
+
+                                    <h6 class="mt-2">Producción total</h6>
+
+                                    <p class="mb-1">
+                                        HG: 25 cub + 5 und = 780 uni
+                                    </p>
+
+                                    <p>
+                                        HP: 18 cub + 10 und = 580 uni
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- VENTAS -->
+                        <div class="col-12 col-md-6">
+                            <div class="card text-center">
+                                <div class="card-body">
+
+                                    <i class="bi bi-cart fs-3"></i>
+
+                                    <h6 class="mt-2">Ventas total</h6>
+
+                                    <p>
+                                        HG: $805.000 + HP: $308.500 =
+                                    </p>
+
+                                    <h5>$1'113.500</h5>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- GASTOS -->
+                        <div class="col-12 col-md-6">
+                            <div class="card text-center">
+                                <div class="card-body">
+
+                                    <i class="bi bi-coin fs-3"></i>
+
+                                    <h6 class="mt-2">Total gastos</h6>
+
+                                    <h5>$565.000</h5>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- CONSUMO INTERNO -->
+                        <div class="col-12 col-md-6">
+                            <div class="card text-center">
+                                <div class="card-body">
+
+                                    <i class="bi bi-basket fs-3"></i>
+
+                                    <h6 class="mt-2">Consumo interno</h6>
+
+                                    <p>
+                                        HP: 6 cub + 13 und
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOTÓN ATRÁS -->
+                    <div class="row mt-4">
+                        <div class="col-12">
+                           <a href="menu.html" class="btn btn-outline-secondary w-100">
+                             <i class="bi bi-arrow-left"></i> Atrás
+                           </a>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- Bootstrap JS para componentes interactivos -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
+
+
+
+
